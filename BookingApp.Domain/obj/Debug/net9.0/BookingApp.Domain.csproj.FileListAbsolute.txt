@@ -1,0 +1,11 @@
+E:\New folder (2)\BookingApp.Domain\bin\Debug\net9.0\BookingApp.Domain.deps.json
+E:\New folder (2)\BookingApp.Domain\bin\Debug\net9.0\BookingApp.Domain.dll
+E:\New folder (2)\BookingApp.Domain\bin\Debug\net9.0\BookingApp.Domain.pdb
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.AssemblyInfoInputs.cache
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.AssemblyInfo.cs
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.csproj.CoreCompileInputs.cache
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.dll
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\refint\BookingApp.Domain.dll
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\BookingApp.Domain.pdb
+E:\New folder (2)\BookingApp.Domain\obj\Debug\net9.0\ref\BookingApp.Domain.dll

@@ -1,0 +1,15 @@
+E:\New folder (2)\BookingApp.Application\bin\Debug\net9.0\BookingApp.Application.deps.json
+E:\New folder (2)\BookingApp.Application\bin\Debug\net9.0\BookingApp.Application.dll
+E:\New folder (2)\BookingApp.Application\bin\Debug\net9.0\BookingApp.Application.pdb
+E:\New folder (2)\BookingApp.Application\bin\Debug\net9.0\BookingApp.Domain.dll
+E:\New folder (2)\BookingApp.Application\bin\Debug\net9.0\BookingApp.Domain.pdb
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.csproj.AssemblyReference.cache
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.AssemblyInfoInputs.cache
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.AssemblyInfo.cs
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.csproj.CoreCompileInputs.cache
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingA.D01D291C.Up2Date
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.dll
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\refint\BookingApp.Application.dll
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\BookingApp.Application.pdb
+E:\New folder (2)\BookingApp.Application\obj\Debug\net9.0\ref\BookingApp.Application.dll

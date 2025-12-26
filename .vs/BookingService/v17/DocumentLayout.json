@@ -1,0 +1,439 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\bookingapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\bookingapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F35BE0-5E01-4E54-994B-DE8AC57F91DC}|BookingApp.UnitTests\\BookingApp.UnitTests.csproj|e:\\project\\bookingapp.unittests\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F35BE0-5E01-4E54-994B-DE8AC57F91DC}|BookingApp.UnitTests\\BookingApp.UnitTests.csproj|solutionrelative:bookingapp.unittests\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|e:\\project\\bookingapp.infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|solutionrelative:bookingapp.infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\validators\\createbookingrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\validators\\createbookingrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\dtos\\createbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\dtos\\createbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\dtos\\bookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\dtos\\bookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|e:\\project\\bookingapp.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|solutionrelative:bookingapp.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|e:\\project\\bookingapp.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|solutionrelative:bookingapp.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|e:\\project\\bookingapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|solutionrelative:bookingapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|e:\\project\\bookingapp.infrastructure\\migrations\\20251226085937_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|solutionrelative:bookingapp.infrastructure\\migrations\\20251226085937_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\bookingapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\bookingapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|e:\\project\\bookingapp.domain\\bookingapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|solutionrelative:bookingapp.domain\\bookingapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|e:\\project\\bookingapp.infrastructure\\bookingapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|solutionrelative:bookingapp.infrastructure\\bookingapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|e:\\project\\bookingapp.infrastructure\\bookingapp.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{61D6E2A9-C479-43AE-855D-9444A617A7E7}|BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj|solutionrelative:bookingapp.infrastructure\\bookingapp.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|e:\\project\\bookingapp.domain\\bookingapp.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E534CD85-E0AB-40E8-839D-EE3BBA28D350}|BookingApp.Domain\\BookingApp.Domain.csproj|solutionrelative:bookingapp.domain\\bookingapp.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|e:\\project\\bookingapp.application\\bookingapp.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5F0B26D6-A24F-4D6A-8951-3077BFDE34FF}|BookingApp.Application\\BookingApp.Application.csproj|solutionrelative:bookingapp.application\\bookingapp.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|e:\\project\\bookingapp.api\\bookingapp.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A03AD81D-7A41-4D38-8FC2-F6C20E05C8F8}|BookingApp.Api\\BookingApp.Api.csproj|solutionrelative:bookingapp.api\\bookingapp.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingServiceTests.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.UnitTests\\BookingServiceTests.cs",
+              "RelativeDocumentMoniker": "BookingApp.UnitTests\\BookingServiceTests.cs",
+              "ToolTip": "E:\\Project\\BookingApp.UnitTests\\BookingServiceTests.cs",
+              "RelativeToolTip": "BookingApp.UnitTests\\BookingServiceTests.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:07:33.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "BookingApp.Api\\Controllers\\BookingsController.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "BookingApp.Api\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:02:12.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\Interfaces\\IBookingService.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\Interfaces\\IBookingService.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\Interfaces\\IBookingService.cs",
+              "RelativeToolTip": "BookingApp.Application\\Interfaces\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:39:05.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateBookingRequest.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\DTOs\\CreateBookingRequest.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\DTOs\\CreateBookingRequest.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\DTOs\\CreateBookingRequest.cs",
+              "RelativeToolTip": "BookingApp.Application\\DTOs\\CreateBookingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:37:39.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BookingApp.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BookingApp.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:53:37.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "BookingApp.Application\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:57:55.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingApp.Api.csproj",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\BookingApp.Api.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Api\\BookingApp.Api.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\BookingApp.Api.csproj",
+              "RelativeToolTip": "BookingApp.Api\\BookingApp.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:11:49.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateBookingRequestValidator.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\Validators\\CreateBookingRequestValidator.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\Validators\\CreateBookingRequestValidator.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\Validators\\CreateBookingRequestValidator.cs",
+              "RelativeToolTip": "BookingApp.Application\\Validators\\CreateBookingRequestValidator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:02:23.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\Services\\BookingService.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\Services\\BookingService.cs",
+              "RelativeToolTip": "BookingApp.Application\\Services\\BookingService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAtwCoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:18:00.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "BookingApp.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "BookingApp.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswDkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:10:10.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingResponse.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\DTOs\\BookingResponse.cs",
+              "RelativeDocumentMoniker": "BookingApp.Application\\DTOs\\BookingResponse.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\DTOs\\BookingResponse.cs",
+              "RelativeToolTip": "BookingApp.Application\\DTOs\\BookingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:39:24.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "BookingApp.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "BookingApp.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:53:57.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Domain\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "BookingApp.Domain\\Entities\\Booking.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Domain\\Entities\\Booking.cs",
+              "RelativeToolTip": "BookingApp.Domain\\Entities\\Booking.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:26:25.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "BookingApp.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "BookingApp.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:55:48.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251226085937_InitialCreate.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Infrastructure\\Migrations\\20251226085937_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BookingApp.Infrastructure\\Migrations\\20251226085937_InitialCreate.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Infrastructure\\Migrations\\20251226085937_InitialCreate.cs",
+              "RelativeToolTip": "BookingApp.Infrastructure\\Migrations\\20251226085937_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:01:46.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookingApp.Domain.csproj",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Domain\\BookingApp.Domain.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Domain\\BookingApp.Domain.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Domain\\BookingApp.Domain.csproj",
+              "RelativeToolTip": "BookingApp.Domain\\BookingApp.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T05:25:17.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BookingApp.Api\\appsettings.json",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\appsettings.json",
+              "RelativeToolTip": "BookingApp.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T05:19:55.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BookingApp.Api\\Program.cs",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\Program.cs",
+              "RelativeToolTip": "BookingApp.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:21:48.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingApp.Application.csproj",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\BookingApp.Application.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Application\\BookingApp.Application.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\BookingApp.Application.csproj",
+              "RelativeToolTip": "BookingApp.Application\\BookingApp.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:12:08.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookingApp.Infrastructure.csproj",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "RelativeToolTip": "BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:12:24.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BookingApp.Infrastructure",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "RelativeToolTip": "BookingApp.Infrastructure\\BookingApp.Infrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:01:36.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookingApp.Domain",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Domain\\BookingApp.Domain.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Domain\\BookingApp.Domain.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Domain\\BookingApp.Domain.csproj",
+              "RelativeToolTip": "BookingApp.Domain\\BookingApp.Domain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:32:20.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookingApp.Application",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Application\\BookingApp.Application.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Application\\BookingApp.Application.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Application\\BookingApp.Application.csproj",
+              "RelativeToolTip": "BookingApp.Application\\BookingApp.Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:33:49.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BookingApp.Api",
+              "DocumentMoniker": "E:\\Project\\BookingApp.Api\\BookingApp.Api.csproj",
+              "RelativeDocumentMoniker": "BookingApp.Api\\BookingApp.Api.csproj",
+              "ToolTip": "E:\\Project\\BookingApp.Api\\BookingApp.Api.csproj",
+              "RelativeToolTip": "BookingApp.Api\\BookingApp.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T06:33:31.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAAABAAAAAAAAAAAgwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-26T06:13:45.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.416\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-26T06:12:43.07Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
